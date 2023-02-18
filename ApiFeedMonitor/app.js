@@ -96,7 +96,7 @@ function SEND_POST(data) {
       description: LAST_ID,
       url: `${CONFIG.SERVER}/profile/${id}/`,
       color: CONFIG.COLOR,
-      author: { name: '#' + (15839512 - LAST_ID).toLocaleString() },
+      author: { name: '#' + Math.abs(29760166 - LAST_ID).toLocaleString() },
       fields: [{ name: 'Has posted:', value: FORMAT_ENTITIES(message) }],
       footer: { text: GET_DATE(created) },
       thumbnail: { url: FORMAT_IMAGE(profile_image) },
@@ -123,6 +123,7 @@ function SEND_POST(data) {
       description: LAST_ID,
       url: `${CONFIG.SERVER}/profile/${id}/`,
       color: CONFIG.COLOR,
+      author: { name: '#' + Math.abs(29760166 - LAST_ID).toLocaleString() },
       fields: [
         { name: 'Has wall-posted:', value: '\n' },
         { name: 'From:', value: `[${REMOVE_MARKDOWN(name)}](${CONFIG.SERVER}/profile/${id}/)` },
@@ -154,6 +155,7 @@ function SEND_POST(data) {
       description: LAST_ID,
       url: `${CONFIG.SERVER}/profile/${id}/`,
       color: CONFIG.COLOR,
+      author: { name: '#' + Math.abs(29760166 - LAST_ID).toLocaleString() },
       fields: [{ name: 'Earned a badge:', value: badge_name }],
       footer: { text: GET_DATE(created) },
       thumbnail: { url: FORMAT_IMAGE(badge_image) }
@@ -180,6 +182,7 @@ function SEND_POST(data) {
       description: LAST_ID,
       url: `${CONFIG.SERVER}/profile/${id}/`,
       color: CONFIG.COLOR,
+      author: { name: '#' + Math.abs(29760166 - LAST_ID).toLocaleString() },
       fields: [
         { name: 'Has purchased an avatar:', value: '\n' },
         { name: 'Creator:', value: `[${REMOVE_MARKDOWN(creator_name)}](${CONFIG.SERVER}/profile/${creator_id}/)` },
@@ -210,6 +213,7 @@ function SEND_POST(data) {
       description: LAST_ID,
       url: `${CONFIG.SERVER}/profile/${id}/`,
       color: CONFIG.COLOR,
+      author: { name: '#' + Math.abs(29760166 - LAST_ID).toLocaleString() },
       fields: [{ name: 'Has published a game:', value: `[${FORMAT_ENTITIES(planet_name)}](${CONFIG.SERVER}/games/play/${planet_id}/)` }],
       footer: { text: GET_DATE(created) },
       image: { url: FORMAT_IMAGE(planet_image) },
@@ -242,6 +246,7 @@ function SEND_POST(data) {
           description: LAST_ID,
           url: `${CONFIG.SERVER}/profile/${id}/`,
           color: CONFIG.COLOR,
+          author: { name: '#' + Math.abs(29760166 - LAST_ID).toLocaleString() },
           fields: [
             { name: 'Name has been changed:', value: '\n' },
             { name: 'Old:', value: FORMAT_ENTITIES(old_name) },
