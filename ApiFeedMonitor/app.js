@@ -53,13 +53,13 @@ const CONFIG = {
   NAME: 'API Monitor (WWW)',
   SERVER: 'https://www.kogama.com', // 'https://kogama.com.br' OR 'https://friends.kogama.com'
   COLOR: 5800703, // decimal color
-  AVATAR: 'https://play-lh.googleusercontent.com/Oq0WGvSCr_I2c0TWNPSjYv_VjMOjhbEQoH6gwRXnR1Pn6jz2VRn6TpzrTuLIJ5pnkPBR',
-  POST: 'https://discord.com/api/webhooks/1074379021774749746/F4NqMthYkLoCXDLWTeuSq2AhPCz-2vcEyaGG1or6yElFfUf06pfE4A1xIV3YFcq_hWcd',
-  WALL_POST: 'https://discord.com/api/webhooks/1074003916255154267/gATbciw2Jmr1i9ybSShDL7yC6SYMjBjRYtQOLMYCgccISlaBItSIbXvTsdq02gBZ3--e',
-  MARKETPLACE: 'https://discord.com/api/webhooks/1074005006493171753/GpDz2GlgASf5l9LPw4IAdTgQ_cJ14TOE2sdZ_Ou9_xgT64VuwXjWbIfalu34Lo84lgt4',
-  BADGES: 'https://discord.com/api/webhooks/1074388182768029727/sosCom-tNwTpdhX9kC479BPvxWQUkeqFGeFnGGK7tHEByH1ZJguOoYllsJwe6w9cnk1m',
-  GAMES: 'https://discord.com/api/webhooks/1075369973700108348/_R3nUqLKsOc32MOSxiGRcmwVDQ6sJDl0pRzzo-4pGt7gHo_ht2kSbT_6XuRjH7YyNOIu',
-  USERNAME_URL: 'https://discord.com/api/webhooks/1074739182548811786/qei9BLyd7Gm15lMerxv2DJT8RxmyH0S_ESxB1Anu0Up7E80pdBOL6QzE6mxgRPioiu-3',
+  AVATAR: 'DISCORD_WEBHOOK_URL',
+  POST: 'DISCORD_WEBHOOK_URL',
+  WALL_POST: 'DISCORD_WEBHOOK_URL',
+  MARKETPLACE: 'DISCORD_WEBHOOK_URL',
+  BADGES: 'DISCORD_WEBHOOK_URL',
+  GAMES: 'DISCORD_WEBHOOK_URL',
+  USERNAME_URL: 'DISCORD_WEBHOOK_URL',
 }
 
 var LAST_ID;
